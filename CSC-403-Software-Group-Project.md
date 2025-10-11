@@ -1,1 +1,0 @@
-For our group project, we decided to work on the Open Source project NV Access, a ..
