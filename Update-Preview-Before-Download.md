@@ -1,4 +1,4 @@
-Adds a hyperlink on the install page to check the changelog before installing the new update. Used to check if there are features you dislike or addons that would break after installing. 
+Adds a hyperlink on the install page to check the changelog before installing the new update. Used to check if there are features you dislike or addons that would break after installing. This was made in installerGui.py in the InstallerDialog class. 
 
 Based on issue here:
 https://github.com/nvaccess/nvda/issues/14274
