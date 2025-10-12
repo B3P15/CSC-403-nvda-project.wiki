@@ -3,12 +3,14 @@ Author: Kieran Gilpin
 <br>
 Date:
 <br>
-Description:
+# Description
 <br>
 Referenced Issue:
 <br>
+How to use:
+<br>
 General approach:
 <br>
-What Went Right:
+# What Went Right:
 <br>
-What Went Wrong:
+# What Went Wrong:
