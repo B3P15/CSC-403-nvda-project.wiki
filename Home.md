@@ -1,8 +1,6 @@
-<div>
-Welcome to the CSC-403-nvda-project wiki!
-</div>
+Documentation for Team Lack (CSC403 Sprint 1)!<br><br>
 Link to the original NVDA Repository: [Here](https://github.com/nvaccess/nvda)
-<br>
+<br><br>
 See all of our Changes:<br>
 [Update Preview](https://github.com/B3P15/CSC-403-nvda-project/wiki/Update-Preview-Before-Download)<br>
 [Announce Webpage Loading Complete](https://github.com/B3P15/CSC-403-nvda-project/wiki/Andrew-Rupp-Feature-Implementation)<br>
