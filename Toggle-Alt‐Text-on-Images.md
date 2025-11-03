@@ -3,7 +3,7 @@ Author: Logan Coker<br>
 Incomplete Issue
 
 ## Description
-Referenced Issue: [Here]()<br>
+Referenced Issue: [Here](https://github.com/nvaccess/nvda/issues/18151)<br>
 * On webpages, images sometimes have un-useful alt-text descriptions, even being gibberish sometimes. Some users wanted a way to turn off the reading of alt-text on images
 ## General Approach
 * Solution 1 (failed): I first tried to go directly to the source and stop the alt-text while the pages were being parsed. However, this was in a c++ file, outside of the source directory, aka. the majority of the code, so I ran into may issues trying to talk between the files. Because the user setting is created in source, and in a python file, it is very difficult and convoluted to create a link to the c++ file. After exploring this path a bit, I decided to abandon this route and choose a different solution. 
