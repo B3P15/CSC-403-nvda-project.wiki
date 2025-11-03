@@ -14,3 +14,4 @@ See all of our Changes:<br>
 [Changes Applied Announcement](https://github.com/B3P15/CSC-403-nvda-project/wiki/Settings-Apply-Changes-Announcement)<br>
 [Mouse Coordinate Readout](https://github.com/B3P15/CSC-403-nvda-project/wiki/Mouse-Coordinate-Reading)<br>
 ["Image Captioning On" message removal](https://github.com/B3P15/CSC-403-nvda-project/wiki/Removed-Delayed-"Image-Captioning-On"-message)<br>
+[Toggle alt-text on Images](https://github.com/B3P15/CSC-403-nvda-project/wiki/Toggle-Alt‐Text-on-Images)<br>
