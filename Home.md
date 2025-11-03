@@ -11,3 +11,4 @@ See all of our Changes:<br>
 ### Sprint 2
 [Proper Focus on Startup](https://github.com/B3P15/CSC-403-nvda-project/wiki/Proper-Focus-on-Startup-Feature)<br>
 [NVDA Menu Cursor Movement](https://github.com/B3P15/CSC-403-nvda-project/wiki/NVDA-Menu-Cursor-Movement-Feature)<br>
+[Changes Applied Announcement](https://github.com/B3P15/CSC-403-nvda-project/wiki/Settings-Apply-Changes-Announcement)<br>
