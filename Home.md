@@ -16,3 +16,4 @@ See all of our Changes:<br>
 ["Image Captioning On" message removal](https://github.com/B3P15/CSC-403-nvda-project/wiki/Removed-Delayed-"Image-Captioning-On"-message)<br>
 [Toggle alt-text on Images](https://github.com/B3P15/CSC-403-nvda-project/wiki/Toggle-Alt‐Text-on-Images)<br>
 [Indication When Mouse Cursor Hits a Wall](https://github.com/B3P15/CSC-403-nvda-project/wiki/Indication-When-Mouse-Cursor-Hits-A-Wall)<br>
+[Global Mic Mute Gesture](https://github.com/B3P15/CSC-403-nvda-project/wiki/Global-Mute-Gesture)
