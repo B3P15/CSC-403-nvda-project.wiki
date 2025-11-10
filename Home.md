@@ -19,4 +19,4 @@ See all of our Changes:<br>
 [Global Mic Mute Gesture](https://github.com/B3P15/CSC-403-nvda-project/wiki/Global-Mute-Gesture)<br>
 <br>
 ### Sprint 3
-[Announcement of Remaining Laptop Battery Charge Time]()
+[Announcement of Remaining Laptop Battery Charge Time](https://github.com/B3P15/CSC-403-nvda-project/wiki/Announcement-of-Remaining-Laptop-Battery-Charge-Time)
