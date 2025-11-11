@@ -21,3 +21,4 @@ See all of our Changes:<br>
 ### Sprint 3
 [Announcement of Remaining Laptop Battery Charge Time](https://github.com/B3P15/CSC-403-nvda-project/wiki/Announcement-of-Remaining-Laptop-Battery-Charge-Time)<br>
 [Debug Version Message Copy](https://github.com/B3P15/CSC-403-nvda-project/wiki/Debug-Version-Copy)<br>
+[Announcing Cut, Copy, and Paste Commands](https://github.com/B3P15/CSC-403-nvda-project/wiki/Announcing-Cut,-Copy,-and-Paste-Keybinds-on-Execution)<br>
