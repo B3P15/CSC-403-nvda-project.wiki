@@ -20,3 +20,4 @@ See all of our Changes:<br>
 <br>
 ### Sprint 3
 [Announcement of Remaining Laptop Battery Charge Time](https://github.com/B3P15/CSC-403-nvda-project/wiki/Announcement-of-Remaining-Laptop-Battery-Charge-Time)
+[Debug Version Message Copy](https://github.com/B3P15/CSC-403-nvda-project/wiki/Debug-Version-Copy)
